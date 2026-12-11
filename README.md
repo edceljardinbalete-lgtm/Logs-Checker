@@ -76,3 +76,13 @@ Plain HTML/CSS/JavaScript — no framework, no build tooling. External libraries
 ## License
 
 No license has been chosen yet — add one (e.g. MIT) if you plan to share this outside your organization.
+
+## Dashboard Builder
+
+`dashboard.html` is a second single-file, client-side app: a generic **Verifone dashboard generator**.
+
+- Load a CSV / JSON file (or paste it) — column types are detected automatically; date columns also get a `(month)` roll-up column
+- Add widgets: KPI, column (stacked), bar list, line, donut and sortable table, with sum / average / count / distinct / min / max, series splits, top-N and number formats
+- Global filter, light/dark theme, optional logo upload (use the official Verifone logo)
+- **Export HTML** produces one standalone, offline dashboard file; **Save / Open project** keeps the config and data as JSON; **Print / PDF** for sharing
+- Data never leaves the browser (config is kept in `localStorage`)
